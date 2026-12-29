@@ -94,6 +94,20 @@
   margin: 20px 0 22px;
 }
 
+.details {
+  margin-top: 16px;
+  font-size: 0.94rem;
+  color: var(--text-2);
+}
+.feature:has(details[open]) { align-items: start; }
+.details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent);
+}
+.details h4 { margin-top: 14px; font-size: 0.94rem; color: var(--text); }
+.details ul { margin-top: 4px; padding-left: 18px; display: grid; gap: 4px; }
+
 .access {
   font-size: 0.88rem;
   color: var(--muted);

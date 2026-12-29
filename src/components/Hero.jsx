@@ -13,7 +13,7 @@ export default function Hero() {
           </p>
 
           <h1 className={styles.title}>
-            Hi, I'm {profile.name.split(' ')[0]}.
+            I'm {profile.name}.
             <span className={styles.titleSub}>
               I build web applications <em>end to end</em> — from the API to the interface.
             </span>

@@ -8,4 +8,5 @@ export const render = () => renderToString(
   </React.StrictMode>
 )
 
-export { profile, skills } from './data/profile'
+export * from './data/profile'
+export { featuredProjects, projects } from './data/projects'

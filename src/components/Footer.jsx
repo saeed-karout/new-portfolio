@@ -13,6 +13,7 @@ export default function Footer() {
           <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><GitHubIcon size={18} /></a>
           <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><LinkedInIcon size={18} /></a>
           <a href={`mailto:${profile.email}`} aria-label="Email"><Icon name="mail" size={18} /></a>
+          <a href="/ar/" lang="ar" hrefLang="ar">العربية</a>
           <a href="#top" className={styles.top}>Back to top ↑</a>
         </div>
       </div>

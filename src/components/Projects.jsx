@@ -9,13 +9,13 @@ const INITIAL_COUNT = 6
 
 function Featured({ project, index }) {
   const ref = useReveal()
-  const { title, tagline, role, description, points, stack, image, site, access } = project
-  const shot = <img src={image} alt={site ? '' : `Screenshot of ${title}`} loading="lazy" decoding="async" width="1200" height="600" />
+  const { title, tagline, role, description, points, details, stack, image, alt, site, access } = project
+  const shot = <img src={image} alt={alt || `Screenshot of ${title}`} loading="lazy" decoding="async" width="1600" height="1000" />
 
   return (
     <article ref={ref} className={`reveal ${styles.feature} ${index % 2 ? styles.flip : ''}`}>
       {site ? (
-        <a href={site} target="_blank" rel="noreferrer" className={styles.shot} tabIndex={-1} aria-hidden="true">{shot}</a>
+        <a href={site} target="_blank" rel="noreferrer" className={styles.shot}>{shot}</a>
       ) : (
         <div className={styles.shot}>{shot}</div>
       )}
@@ -31,6 +31,18 @@ function Featured({ project, index }) {
             <li key={p}><Icon name="check" size={18} /> <span>{p}</span></li>
           ))}
         </ul>
+
+        {details && (
+          <details className={styles.details}>
+            <summary>Everything it does</summary>
+            {details.map(d => (
+              <div key={d.title}>
+                <h4>{d.title}</h4>
+                <ul>{d.items.map(i => <li key={i}>{i}</li>)}</ul>
+              </div>
+            ))}
+          </details>
+        )}
 
         <ul className={styles.stack} aria-label="Technologies">
           {stack.map(s => <li key={s} className="chip">{s}</li>)}

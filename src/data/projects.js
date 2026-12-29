@@ -17,16 +17,51 @@ export const featuredProjects = [
     tagline: "QR menus & online stores for Syrian businesses",
     role: "Founder · Full-stack developer",
     description:
-      "A multi-tenant SaaS platform that lets restaurants and shops in Syria create a digital QR menu " +
-      "and an online store in minutes — with ordering, local payments and full Arabic support.",
+      "A multi-tenant SaaS platform where a restaurant or shop in Syria opens its own QR menu or online " +
+      "store in minutes. I built it from an empty folder: the database, the API, the storefronts, the merchant " +
+      "dashboard and the delivery side.",
     points: [
-      "TypeScript REST API on Node.js & Express, with a multi-tenant MySQL + Prisma data layer",
-      "Customer web app in React: QR menus, storefronts and order placement",
-      "Merchant dashboard with live orders over Socket.IO, inventory and point of sale",
-      "Local payments (Sham Cash, cash on delivery) and Arabic RTL throughout",
+      "Live orders over Socket.IO, with sound, browser and Telegram alerts",
+      "QR table ordering, delivery and pickup, paid in cash or with Sham Cash",
+      "Merchant dashboard with inventory, point of sale, customers and analytics",
+      "Each business gets its own subdomain or custom domain, with automatic SSL",
+      "Arabic-first interface, with English and dollar pricing as options",
     ],
-    stack: ["TypeScript", "Node.js", "Express.js", "MySQL", "Prisma", "Socket.IO", "React.js"],
+    details: [
+      {
+        title: "Selling",
+        items: [
+          "Ready-made store and menu designs in the merchant's own colours",
+          "Product options, sizes, extras, wholesale prices, deposits and instalments",
+          "Point of sale with barcode scanning from the phone camera and printable receipts",
+          "Shipping fees for each of Syria's 14 governorates",
+          "A shared marketplace that searches products across all listed businesses",
+        ],
+      },
+      {
+        title: "Running the business",
+        items: [
+          "Live driver tracking, with a Flutter app for delivery drivers",
+          "Order tracking for customers from a single link, with no account needed",
+          "Staff accounts with permissions for each screen",
+          "Coupons, abandoned-cart reminders and affiliate commissions",
+          "Visitor analytics and actual profit per order",
+        ],
+      },
+      {
+        title: "Engineering",
+        items: [
+          "TypeScript across the React front end and the Express API, with 50+ Prisma data models",
+          "Tenant isolation, role-based access, rate limiting and a full security audit",
+          "Automated tests for order placement, pricing, stock and delivery",
+          "Search-friendly storefronts with their own sitemaps and structured data",
+          "Front end on Cloudflare Pages, API on Heroku, images on S3-compatible storage",
+        ],
+      },
+    ],
+    stack: ["TypeScript", "Node.js", "Express.js", "MySQL", "Prisma", "Socket.IO", "React.js", "Tailwind CSS", "Flutter"],
     image: "/images/shamstores.webp",
+    alt: "Sham Stores merchant dashboard with a restaurant QR menu and a clothing store on two phones",
     site: "https://shamstores.com/",
   },
   {
@@ -229,7 +264,7 @@ export const projects = [
     image: "/images/Dashboardorder.webp",
     emoji: "📊",
     site: "https://saeed-karout.github.io/Dashboard-orders/system-admin/",
-    github: "https://github.com/saeed-karout/Dashboard-orders",
+    github: "",
     featured: false,
   },
   {
@@ -262,7 +297,7 @@ export const projects = [
     image: "/images/portfolio.webp",
     emoji: "💼",
     site: "",
-    github: "https://github.com/saeed-karout/portfolio",
+    github: "",
     featured: false,
   },
   // {

@@ -6,6 +6,8 @@
 export const profile = {
   name: 'Mohamad Saeed Karout',
   initials: 'MK',
+  // أسماء أخرى قد يُبحث عنك بها (تظهر في البيانات المنظمة لمحركات البحث)
+  otherNames: ['محمد سعيد قاروط', 'سعيد قاروط', 'Saeed Karout', 'Mhd Saeed Karout'],
   role: 'Full-Stack Developer',
   location: 'Damascus, Syria · Working remotely',
   email: 'mohamadsaeedkarout@gmail.com',
@@ -160,4 +162,32 @@ export const certifications = [
 export const languages = [
   { name: 'Arabic',  level: 'Native' },
   { name: 'English', level: 'Professional working proficiency' },
+]
+
+// ── أسئلة شائعة: تظهر في الصفحة وفي نتائج البحث ──
+export const faq = [
+  {
+    q: 'Who is Mohamad Saeed Karout?',
+    a: 'A full-stack developer from Damascus, Syria. He founded Sham Stores, previously worked for the software company Tessafold and for Plateau Agency, and has taught web development to more than 150 students.',
+  },
+  {
+    q: 'What work is he available for?',
+    a: 'Remote full-time roles, contracts and freelance projects, as a front-end developer (React, Vue.js, TypeScript) or a full-stack developer (Node.js, Express, MySQL).',
+  },
+  {
+    q: 'What does he build?',
+    a: 'Online stores, QR menus, dashboards, company websites and the REST APIs behind them. He can take a project from the data model to deployment, or join an existing team.',
+  },
+  {
+    q: 'Does he build Arabic, right-to-left websites?',
+    a: 'Yes. Arabic is his first language, and Sham Stores was designed right-to-left from the start. He also builds sites in English and in both languages together.',
+  },
+  {
+    q: 'What is Sham Stores?',
+    a: 'A Syrian platform for restaurants and shops. A business opens its own QR menu or online store, receives orders live, and is paid in cash or through Sham Cash. Mohamad designed and built it.',
+  },
+  {
+    q: 'Where is he based, and how do I contact him?',
+    a: `He works remotely from Damascus (UTC+3) in Arabic and English. Write to ${profile.email} or message ${profile.phone} on WhatsApp.`,
+  },
 ]
