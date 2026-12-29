@@ -263,7 +263,7 @@ export const projects = [
     description: "Responsive order-management admin dashboard — Bootstrap + CSS.",
     image: "/images/Dashboardorder.webp",
     emoji: "📊",
-    site: "https://saeed-karout.github.io/Dashboard-orders/system-admin/",
+    site: "",
     github: "",
     featured: false,
   },
