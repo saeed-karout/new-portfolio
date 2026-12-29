@@ -8,7 +8,7 @@ export default function Hero() {
       <div className={`container ${styles.grid}`}>
         <div className={styles.copy}>
           <p className={styles.status}>
-            {/* <span className={styles.dot} aria-hidden="true" /> */}
+            <span className={styles.dot} aria-hidden="true" />
             {profile.status}
           </p>
 
@@ -25,13 +25,7 @@ export default function Hero() {
             <a href="#projects" className="btn btn-primary">
               View my work <Icon name="arrowRight" />
             </a>
-            {profile.cvUrl ? (
-              <a href={profile.cvUrl} className="btn btn-secondary" download>
-                <Icon name="download" /> Download CV
-              </a>
-            ) : (
-              <a href="#contact" className="btn btn-secondary">Contact me</a>
-            )}
+            <a href="#contact" className="btn btn-secondary">Contact me</a>
           </div>
         </div>
 
@@ -51,11 +45,11 @@ export default function Hero() {
           <dl className={styles.facts}>
             <div>
               <dt>Now</dt>
-              <dd>Founder & CEO, <a href="https://shamstores.com/" target="_blank" rel="noreferrer">Sham Stores</a></dd>
+              <dd>Founder, <a href="https://shamstores.com/" target="_blank" rel="noreferrer">Sham Stores</a></dd>
             </div>
             <div>
               <dt>Stack</dt>
-              <dd>Node.js · Express · MySQL · React.js</dd>
+              <dd>Node.js · TypeScript · MySQL · React · Vue.js</dd>
             </div>
             <div>
               <dt>Based in</dt>

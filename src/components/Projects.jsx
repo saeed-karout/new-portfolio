@@ -9,13 +9,16 @@ const INITIAL_COUNT = 6
 
 function Featured({ project, index }) {
   const ref = useReveal()
-  const { title, tagline, role, description, points, stack, image, site } = project
+  const { title, tagline, role, description, points, stack, image, site, access } = project
+  const shot = <img src={image} alt={site ? '' : `Screenshot of ${title}`} loading="lazy" decoding="async" width="1200" height="600" />
 
   return (
     <article ref={ref} className={`reveal ${styles.feature} ${index % 2 ? styles.flip : ''}`}>
-      <a href={site} target="_blank" rel="noreferrer" className={styles.shot} tabIndex={-1} aria-hidden="true">
-        <img src={image} alt="" loading="lazy" decoding="async" width="1200" height="600" />
-      </a>
+      {site ? (
+        <a href={site} target="_blank" rel="noreferrer" className={styles.shot} tabIndex={-1} aria-hidden="true">{shot}</a>
+      ) : (
+        <div className={styles.shot}>{shot}</div>
+      )}
 
       <div className={styles.featureBody}>
         <p className={styles.role}>{role}</p>
@@ -33,9 +36,13 @@ function Featured({ project, index }) {
           {stack.map(s => <li key={s} className="chip">{s}</li>)}
         </ul>
 
-        <a href={site} target="_blank" rel="noreferrer" className="btn btn-secondary btn-sm">
-          Visit {title} <Icon name="arrowUpRight" />
-        </a>
+        {site ? (
+          <a href={site} target="_blank" rel="noreferrer" className="btn btn-secondary btn-sm">
+            Visit {title} <Icon name="arrowUpRight" />
+          </a>
+        ) : (
+          <p className={styles.access}>{access}</p>
+        )}
       </div>
     </article>
   )

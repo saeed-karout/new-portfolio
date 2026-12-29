@@ -17,11 +17,11 @@ export const profile = {
   // ضع صورتك في public/images/profile.jpg ثم اكتب: '/images/profile.jpg'
   photo: '/images/profile.webp',
 
-  // ضع ملف الـ CV في public/ ثم اكتب مثلاً: '/Mohamad-Saeed-Karout-CV.pdf'
+  // يُولَّد ملف الـ CV من هذه البيانات بالأمر: npm run cv
   // يظهر زر Download CV تلقائياً عندما لا يكون فارغاً
-  cvUrl: '',
+  cvUrl: '/Mohamad-Saeed-Karout-CV.pdf',
 
-  status: 'Open to full-time & remote roles',
+  status: 'Open to remote, full-time & freelance work',
 }
 
 export const intro =
@@ -70,14 +70,14 @@ export const services = [
 
 export const experience = [
   {
-    role: 'Founder & CEO',
+    role: 'Founder & Full-Stack Developer',
     company: 'Sham Stores',
     link: 'https://shamstores.com/',
     location: 'Damascus, Syria',
     date: '09/2026 — Present',
     points: [
       'Founded a SaaS platform that turns restaurants and retail shops into digital QR menus and online stores.',
-      'Designed and built the whole platform: Node.js & Express REST API, MySql data layer, and the customer and merchant web apps.',
+      'Designed and built the whole platform: TypeScript REST API on Node.js & Express, MySQL with Prisma, and the customer and merchant web apps.',
       'Built multi-tenant merchant accounts, menu and product management, QR table ordering and the full order flow.',
       'Handle deployment, security and performance in production, plus merchant onboarding and the product roadmap.',
     ],
@@ -121,10 +121,10 @@ export const experience = [
 ]
 
 export const skills = [
-  { group: 'Back-end',  items: ['Node.js', 'Express.js', 'REST APIs', 'JWT Auth', 'MVC', 'C#'] },
-  { group: 'Front-end', items: ['React.js', 'Vue.js', 'TypeScript', 'JavaScript (ES6+)', 'Tailwind CSS', 'Vuetify', 'Bootstrap', 'HTML5 & CSS3'] },
-  { group: 'Databases', items: ['MongoDB', 'Mongoose', 'MySQL'] },
-  { group: 'Tools & Delivery', items: ['Git & GitHub', 'Postman', 'Swagger', 'DigitalOcean', 'Vercel', 'Netlify', 'Agile / Scrum','heroku'] },
+  { group: 'Back-end',  items: ['Node.js', 'Express.js', 'TypeScript', 'REST APIs', 'Socket.IO', 'JWT Auth', 'Laravel', 'C#'] },
+  { group: 'Front-end', items: ['React.js', 'Vue.js', 'JavaScript (ES6+)', 'TypeScript', 'React Query', 'Tailwind CSS', 'Vuetify', 'Bootstrap', 'HTML5 & CSS3'] },
+  { group: 'Databases', items: ['MySQL', 'Prisma', 'MongoDB', 'Mongoose'] },
+  { group: 'Tools & Delivery', items: ['Git & GitHub', 'Postman', 'Swagger', 'DigitalOcean', 'Vercel', 'Netlify', 'Heroku', 'Agile / Scrum'] },
 ]
 
 export const teaching = {

@@ -94,6 +94,11 @@
   margin: 20px 0 22px;
 }
 
+.access {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
 /* ── More projects ── */
 .moreHead {
   margin-top: clamp(64px, 8vw, 96px);

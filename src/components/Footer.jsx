@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className={styles.footer}>
       <div className={`container ${styles.inner}`}>
-        <p className={styles.copy}>
+        <p className={styles.copy} suppressHydrationWarning>
           © {new Date().getFullYear()} {profile.name} · Built with React & Vite
         </p>
         <div className={styles.links}>

@@ -20,12 +20,12 @@ export const featuredProjects = [
       "A multi-tenant SaaS platform that lets restaurants and shops in Syria create a digital QR menu " +
       "and an online store in minutes — with ordering, local payments and full Arabic support.",
     points: [
-      "Node.js & Express REST API with a multi-tenant MySQL data layer",
+      "TypeScript REST API on Node.js & Express, with a multi-tenant MySQL + Prisma data layer",
       "Customer web app in React: QR menus, storefronts and order placement",
-      "Merchant dashboard for menus, products and the full order lifecycle",
+      "Merchant dashboard with live orders over Socket.IO, inventory and point of sale",
       "Local payments (Sham Cash, cash on delivery) and Arabic RTL throughout",
     ],
-    stack: ["Node.js", "Express.js", "MySQL", "React.js", "REST API", "JWT"],
+    stack: ["TypeScript", "Node.js", "Express.js", "MySQL", "Prisma", "Socket.IO", "React.js"],
     image: "/images/shamstores.webp",
     site: "https://shamstores.com/",
   },
@@ -43,7 +43,8 @@ export const featuredProjects = [
     ],
     stack: ["Vue.js", "Node.js", "REST API"],
     image: "/images/flow.webp",
-    site: "https://flow.zoundr.dev/",
+    site: "",
+    access: "Private client platform — not publicly accessible",
   },
   {
     title: "Zoundr Rights",
@@ -57,9 +58,10 @@ export const featuredProjects = [
       "Audit logging and real-time permission updates via the API",
       "Typed, maintainable front end with Vue.js and TypeScript",
     ],
-    stack: ["Vue.js","Node.js", "REST API"],
+    stack: ["Vue.js", "TypeScript", "REST API"],
     image: "/images/rights.webp",
-    site: "https://rights.zoundr.dev/",
+    site: "",
+    access: "Private client platform — not publicly accessible",
   },
 ];
 

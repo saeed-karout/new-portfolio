@@ -11,6 +11,12 @@ npm run dev
 npm run build
 ```
 
+## 📄 CV & Share Image
+```bash
+npm run cv
+```
+يولّد `public/Mohamad-Saeed-Karout-CV.pdf` و`public/og.jpg` من ملفات `src/data`. شغّله بعد أي تعديل على بياناتك (يحتاج Chrome أو Edge).
+
 ---
 
 ## 🖼️ Adding Project Images
